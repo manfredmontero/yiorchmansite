@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu Nombre · QA</title>
+<meta name="claude:search" content="Sitio web personal de una persona de QA (aseguramiento de calidad de software), en español. Cuenta su experiencia en QA y reúne sus proyectos en un menú: asesorías, NutriQA y los que vengan. Fondo azul noche con una red de nodos luminosos, línea de tiempo de experiencia y tarjetas de proyectos. Portafolio personal.">
+<meta name="description" content="Mi experiencia en QA y los proyectos que voy construyendo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- MENÚ: es igual en todas las páginas. Al agregar un proyecto, añade su enlace aquí y en cada página. -->
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>Tu Nombre</a>
+    <nav aria-label="Menú principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="index.html#experiencia">Experiencia QA</a>
+      <a href="asesorias.html">Asesorías</a>
+      <a href="nutriqa.html">NutriQA</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero band" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="tag">QA · Calidad de software · Costa Rica</span>
+      <h1>Hola, soy Tu Nombre. Encuentro lo que falla antes que tus usuarios</h1>
+      <p class="lead">Llevo X años en aseguramiento de calidad de software. Aquí cuento lo que he aprendido y comparto los proyectos que voy construyendo.</p>
+      <div class="cta">
+        <a class="btn main" href="#proyectos">Ver mis proyectos</a>
+        <a class="btn ghost" href="#experiencia">Mi experiencia</a>
+      </div>
+    </div>
+    <svg class="map" viewBox="0 0 560 440" role="img" aria-label="Mapa de mis proyectos conectados alrededor de mi experiencia en QA">
+      <defs>
+        <radialGradient id="glow"><stop offset="0" stop-color="#f7e463" stop-opacity=".55"/><stop offset="1" stop-color="#f7e463" stop-opacity="0"/></radialGradient>
+        <radialGradient id="glowT"><stop offset="0" stop-color="#4fc1c6" stop-opacity=".4"/><stop offset="1" stop-color="#4fc1c6" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g fill="none" stroke="#3b4fd8" stroke-opacity=".35">
+        <circle cx="280" cy="220" r="90"/><circle cx="280" cy="220" r="160"/><circle cx="280" cy="220" r="215" stroke-dasharray="3 8"/>
+      </g>
+      <g stroke="#4fc1c6" stroke-width="2" stroke-opacity=".7">
+        <line x1="280" y1="220" x2="120" y2="120"/><line x1="280" y1="220" x2="450" y2="130"/>
+        <line x1="280" y1="220" x2="420" y2="340"/><line x1="280" y1="220" x2="130" y2="330"/>
+      </g>
+      <g stroke="#eef1ff" stroke-width="1.5" stroke-opacity=".35" stroke-dasharray="4 6">
+        <line x1="280" y1="220" x2="290" y2="50"/>
+      </g>
+      <circle cx="280" cy="220" r="110" fill="url(#glow)"/>
+      <circle cx="120" cy="120" r="60" fill="url(#glowT)"/>
+      <circle cx="450" cy="130" r="60" fill="url(#glowT)"/>
+      <circle cx="280" cy="220" r="36" fill="#f7e463"/>
+      <circle cx="280" cy="220" r="36" fill="none" stroke="#f7e463" class="pulse"/>
+      <text x="280" y="226" text-anchor="middle" font-family="Red Hat Display,sans-serif" font-weight="800" font-size="18" fill="#0b1433">QA</text>
+      <g font-family="Red Hat Text,sans-serif" font-size="15" fill="#eef1ff">
+        <circle cx="120" cy="120" r="14" fill="#4fc1c6"/><text x="120" y="90" text-anchor="middle">Asesorías</text>
+        <circle cx="450" cy="130" r="14" fill="#e8452c"/><text x="450" y="100" text-anchor="middle">NutriQA</text>
+        <circle cx="420" cy="340" r="10" fill="#3b4fd8" stroke="#eef1ff" stroke-width="2"/><text x="420" y="374" text-anchor="middle">Automatización</text>
+        <circle cx="130" cy="330" r="10" fill="#3b4fd8" stroke="#eef1ff" stroke-width="2"/><text x="130" y="364" text-anchor="middle">Pruebas</text>
+        <circle cx="290" cy="50" r="8" fill="none" stroke="#eef1ff" stroke-dasharray="3 3"/><text x="290" y="28" text-anchor="middle" fill-opacity=".7">Próximo proyecto</text>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap facts">
+    <div><b>X años</b><span>en QA y calidad de software</span></div>
+    <div><b>X proyectos</b><span>probados y entregados</span></div>
+    <div><b>2 proyectos</b><span>propios en marcha, y contando</span></div>
+  </div>
+</section>
+
+<section class="about band" id="sobre-mi">
+  <div class="wrap">
+    <div class="photo" aria-label="Espacio para tu foto">TN<small>Tu foto aquí</small></div>
+    <div>
+      <h2>Sobre mí</h2>
+      <p class="lead">Escribe aquí dos o tres frases sobre quién eres: cómo llegaste a QA, qué te gusta de encontrar errores y qué te motiva a crear tus propios proyectos.</p>
+      <p>Un segundo párrafo puede contar tu forma de trabajar: por ejemplo, que la calidad se construye desde el inicio y no al final, y que hoy usas la inteligencia artificial para probar más rápido y mejor.</p>
+      <ul class="chips" aria-label="Habilidades">
+        <li>Pruebas manuales</li><li>Automatización</li><li>Pruebas de API</li><li>Selenium / Cypress</li><li>Agile y Scrum</li><li>IA aplicada a QA</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="exp band" id="experiencia">
+  <div class="wrap">
+    <h2>Mi experiencia en QA</h2>
+    <p class="lead">Los roles, equipos y retos que me formaron.</p>
+    <ol class="timeline">
+      <li><time>20XX – hoy</time><div><h3>Cargo · Empresa</h3><p>Tu rol actual: qué productos pruebas, con qué herramientas y un logro concreto (por ejemplo, redujiste los errores en producción un X %).</p></div></li>
+      <li><time>20XX – 20XX</time><div><h3>Cargo · Empresa</h3><p>Rol anterior y lo más importante que aprendiste ahí.</p></div></li>
+      <li><time>20XX – 20XX</time><div><h3>Cargo · Empresa</h3><p>Tu primer trabajo en QA o en tecnología.</p></div></li>
+      <li><time>Formación</time><div><h3>Título · Universidad</h3><p>Certificaciones como ISTQB u otros cursos que quieras destacar.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PROYECTOS: para agregar uno nuevo, copia una tarjeta <a class="card project"> y cambia el texto y el enlace. -->
+<section class="band" id="proyectos">
+  <div class="wrap">
+    <h2>Mis proyectos</h2>
+    <p class="lead">Lo que voy construyendo aparte de mi trabajo en QA.</p>
+    <div class="grid projects">
+      <a class="card project" href="asesorias.html">
+        <div class="dot" style="background:#4fc1c6"></div>
+        <p class="state">Activo</p>
+        <h3>Asesorías</h3>
+        <p>Te ayudo con calidad de software e inteligencia artificial para tu equipo o empresa.</p>
+        <span class="more">Ver asesorías →</span>
+      </a>
+      <a class="card project" href="nutriqa.html">
+        <div class="dot" style="background:#e8452c"></div>
+        <p class="state">En desarrollo</p>
+        <h3>NutriQA</h3>
+        <p>Sitio web y app móvil que te guía en nutrición y salud, con recomendaciones claras y seguimiento de tu progreso.</p>
+        <span class="more">Conocer NutriQA →</span>
+      </a>
+      <div class="card project soon">
+        <div class="dot" style="background:transparent;border:2px dashed var(--line)"></div>
+        <p class="state">Próximamente</p>
+        <h3>Próximo proyecto</h3>
+        <p>Aquí aparecerá lo siguiente que construya.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact band" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Hablemos</h2>
+      <p class="lead">¿Quieres trabajar conmigo, contratar una asesoría o saber más de alguno de mis proyectos? Escríbeme.</p>
+    </div>
+    <div class="ways">
+      <a href="https://wa.me/50600000000" target="_blank" rel="noopener"><b>WhatsApp</b><span>+506 0000 0000</span></a>
+      <a href="mailto:tu@correo.com"><b>Correo</b><span>tu@correo.com</span></a>
+      <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener"><b>LinkedIn</b><span>/in/tu-usuario</span></a>
+      <a href="https://github.com/manfredmontero" target="_blank" rel="noopener"><b>GitHub</b><span>/manfredmontero</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Tu Nombre</span>
+    <span>Costa Rica</span>
+  </div>
+</footer>
+
+</body>
+</html>
