@@ -66,7 +66,7 @@ a{color:inherit}
 
 /* Sobre mí */
 .about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
-.photo{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,var(--blue),var(--teal));display:grid;place-items:center;color:#fff;font:800 72px "Red Hat Display",sans-serif;position:relative;overflow:hidden}
+.photo{aspect-ratio:1;font-size:96px!important;border-radius:24px;background:linear-gradient(160deg,var(--blue),var(--teal));display:grid;place-items:center;color:#fff;font:800 72px "Red Hat Display",sans-serif;position:relative;overflow:hidden}
 .photo small{position:absolute;bottom:16px;font:500 14px "Red Hat Text",sans-serif;opacity:.85}
 .chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none;margin:20px 0 0}
 .chips li{padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px}
@@ -139,7 +139,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 }
 @media (max-width:700px){
   .hero .wrap,.about .wrap,.contact .wrap,.quotes .grid,.grid,.steps,.projects,.feats{grid-template-columns:minmax(0,1fr)}
-  .photo{max-width:280px}
+  .photo{max-width:240px}
   .timeline li{grid-template-columns:minmax(0,1fr);gap:6px}
   .facts{grid-template-columns:minmax(0,1fr);gap:12px}
   .top nav{width:100%;overflow-x:auto;flex-wrap:nowrap}
