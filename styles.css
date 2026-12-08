@@ -145,3 +145,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
   .top nav{width:100%;overflow-x:auto;flex-wrap:nowrap}
   .top nav a{flex:none}
 }
+
+/* Cambio de idioma */
+.top nav a.lang{border:1px solid #3a4680;border-radius:999px;padding:8px 14px;margin-block:2px;color:#eef1ff}
+.top nav a.lang:hover{border-color:var(--teal)}

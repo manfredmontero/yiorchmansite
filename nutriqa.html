@@ -1,63 +1,66 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NutriQA · Manfred Montero</title>
-<meta name="description" content="NutriQA: sitio web y app móvil que guía a las personas en nutrición y salud.">
+<meta name="description" content="NutriQA: a website and mobile app that guides people in nutrition and health.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="en" href="nutriqa.html">
+<link rel="alternate" hreflang="es" href="es/nutriqa.html">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- MENÚ: es igual en todas las páginas. Al agregar un proyecto, añade su enlace aquí y en cada página. -->
+<!-- MENU: same on every page. When you add a project, add its link here and on every page (English and /es/). -->
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html"><i></i>Manfred Montero</a>
-    <nav aria-label="Menú principal">
-      <a href="index.html">Inicio</a>
-      <a href="index.html#experiencia">Experiencia QA</a>
-      <a href="asesorias.html">Asesorías</a>
+    <nav aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="index.html#experience">QA experience</a>
+      <a href="consulting.html">Consulting</a>
       <a href="nutriqa.html" aria-current="page">NutriQA</a>
-      <a href="index.html#contacto">Contacto</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="lang" href="es/nutriqa.html" hreflang="es" lang="es">Español</a>
     </nav>
   </div>
 </header>
 
 <section class="page-hero band">
   <div class="wrap">
-    <a class="crumb" href="index.html#proyectos">← Mis proyectos</a>
-    <span class="tag" style="display:block">En desarrollo</span>
+    <a class="crumb" href="index.html#projects">← My projects</a>
+    <span class="tag" style="display:block">In development</span>
     <h1>NutriQA</h1>
-    <p class="lead">Un sitio web y una app móvil que guían a las personas en nutrición y salud: entender qué comen, cuánto necesitan y cómo mejorar sus hábitos, con recomendaciones claras y un seguimiento sencillo de su progreso.</p>
+    <p class="lead">A website and mobile app that guides people in nutrition and health: understanding what they eat, how much they need and how to improve their habits, with clear recommendations and simple progress tracking.</p>
     <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:28px">
-      <a class="btn main" href="https://github.com/manfredmontero/nutriqa" target="_blank" rel="noopener">Ver el código en GitHub</a>
-      <a class="btn ghost" href="index.html#contacto">Quiero saber más</a>
+      <a class="btn main" href="https://github.com/manfredmontero/nutriqa" target="_blank" rel="noopener">See the code on GitHub</a>
+      <a class="btn ghost" href="index.html#contact">Learn more</a>
     </div>
   </div>
 </section>
 
 <section class="band">
   <div class="wrap">
-    <h2>Lo que va a hacer</h2>
-    <p class="lead">Funciones planeadas. El proyecto está en su etapa inicial y todavía no están construidas.</p>
+    <h2>What it will do</h2>
+    <p class="lead">Planned features. The project is in its early stages and these are not built yet.</p>
     <div class="feats">
-      <article class="card"><div class="dot" style="background:#4fc1c6"></div><h3>Perfil personal</h3><p>Edad, peso, altura, nivel de actividad, metas (bajar, mantener o subir de peso) y preferencias o restricciones alimentarias.</p></article>
-      <article class="card"><div class="dot" style="background:#f7e463"></div><h3>Calorías y macros</h3><p>Calorías diarias recomendadas y reparto de proteínas, carbohidratos y grasas según tu perfil.</p></article>
-      <article class="card"><div class="dot" style="background:#e8452c"></div><h3>Planes y seguimiento</h3><p>Menús y recetas según tus metas, y registro de comidas, peso y hábitos con gráficos de tu progreso.</p></article>
+      <article class="card"><div class="dot" style="background:#4fc1c6"></div><h3>Personal profile</h3><p>Age, weight, height, activity level, goals (lose, maintain or gain weight) and dietary preferences or restrictions.</p></article>
+      <article class="card"><div class="dot" style="background:#f7e463"></div><h3>Calories and macros</h3><p>Recommended daily calories and protein, carbohydrate and fat breakdown based on your profile.</p></article>
+      <article class="card"><div class="dot" style="background:#e8452c"></div><h3>Plans and tracking</h3><p>Menus and recipes for your goals, plus logging of meals, weight and habits with charts of your progress.</p></article>
     </div>
   </div>
 </section>
 
 <section class="exp band">
   <div class="wrap">
-    <h2>La historia del proyecto</h2>
+    <h2>The story so far</h2>
     <ol class="timeline">
-      <li><time>Idea</time><div><h3>Por qué lo empecé</h3><p>Cuenta qué te llevó a crear NutriQA.</p></div></li>
-      <li><time>Hoy</time><div><h3>En qué va</h3><p>La base del proyecto ya está lista: un monorepo en TypeScript con Next.js para la web, Expo / React Native para la app y Supabase como backend, con las herramientas de pruebas configuradas desde el día uno.</p></div></li>
-      <li><time>Siguiente</time><div><h3>Lo que viene</h3><p>El próximo paso o lanzamiento.</p></div></li>
+      <li><time>Idea</time><div><h3>Why I started it</h3><p>Tell what led you to create NutriQA.</p></div></li>
+      <li><time>Today</time><div><h3>Where it stands</h3><p>The foundation is in place: a TypeScript monorepo with Next.js for the web, Expo / React Native for the app and Supabase as the backend, with testing tools set up from day one.</p></div></li>
+      <li><time>Next</time><div><h3>What's coming</h3><p>The next step or launch.</p></div></li>
     </ol>
   </div>
 </section>
@@ -65,7 +68,7 @@
 <footer class="site">
   <div class="wrap">
     <span>© 2026 Manfred Montero</span>
-    <span><a href="index.html">Volver al inicio</a></span>
+    <span>Costa Rica</span>
   </div>
 </footer>
 
